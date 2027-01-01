@@ -1,0 +1,10 @@
+title: Doblaje al castellano de KH 0.2
+originalAuthor: Ecos del Doblaje
+description: Juega a Kingdom Hearts 0.2 Birth by Sleep - A Fragmentary Passage con las voces y las cinemáticas en castellano.
+game: kh02
+download:
+- KH02-Doblaje-*.zip
+- file: KH02-Cancion-Opening.zip
+  option: Opening en castellano (BiBi Rodríguez)
+- file: KH02-Cancion-Ending.zip
+  option: Ending en castellano (Marta Delgado)
